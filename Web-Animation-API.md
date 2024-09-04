@@ -1,5 +1,6 @@
 # Web Animation API
-**웹 애니메이션 표준 기술(Web Standard)**  [공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)<br>
+[공식 문서](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API)<br>
+**웹 애니메이션 표준 기술(Web Standard)**  
 ![image](https://github.com/user-attachments/assets/2c4810c3-564c-457a-8d09-6374401deb98)<br><br><br>
 
 ## 왜 쓰는가?
