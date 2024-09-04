@@ -25,6 +25,7 @@ js에서 이벤트 바인딩해서 처리하는 것보다 훨씬 깔끔하다.<b
 <br><br>
 
 ## 활용
+### 사람들이 많이 쓰는 간편한 방식
 반환된 animation 객체를 이용
 - `animation.play()`
 - `animation.pause()`
@@ -60,6 +61,41 @@ animations.ready.then((data) => {
   // console.log("ready: 애니메이션 시작!");
   console.log(data === animations);
 });
+```
+<br>
+
+### 생성자 함수 이용
+```js
+const box = document.querySelector(".box");
+
+const keyframes = [
+  { transform: "translateX(0)", opacity: 0 },
+  { transform: "translateX(-50px)", opacity: 1, offset: 0.6 },
+  { transform: "translateX(200px)", opacity: 0.5 },
+];
+
+const options = {
+  duration: 2000,
+  easing: "linear",
+  fill: "forwards",
+  iterations: Infinity,
+  direction: "alternate",
+};
+
+// 애니메이션 객체 생성자 함수로 생성
+new Animation(
+  // 키프레임 이펙트 생성자 함수 호출
+  new KeyframeEffect(
+    // 애니메이션을 적용할 오브젝트
+    box,
+
+    // 키프레임 설정
+    keyframes,
+
+    // 타이밍 관련 옵션
+    options
+  )
+).play();
 ```
 
 
