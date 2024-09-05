@@ -17,3 +17,12 @@ offset-path: path( "m.5,443.85V52.36C.5,23.72,23.72.5,52.36.5s51.86,23.22,51.86,
 ```css
 offset-distance: 500px;
 ```
+<br>
+
+### offset-rotate
+요소가 경로를 따라 움직이면서 회전할지 여부를 설정<br>
+자동으로 회전하게 하거나, 특정 각도로 회전하게 할 수 있다<br>
+※ auto를 넣어줘야 자동으로 회전한다
+```css
+offset-rotate: auto 90deg;
+```
