@@ -1,5 +1,6 @@
 # Motion Path
 CSS에서 요소가 지정된 경로를 따라 애니메이션되도록 하는 기능.
+<br><br>
 
 ## 주요 속성
 ### `offset-path`
